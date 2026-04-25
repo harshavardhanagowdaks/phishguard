@@ -1,0 +1,231 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Georgia', serif;
+  background: #f7f6f2;
+  color: #1a1a1a;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.logo {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #111;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #777;
+  margin-top: 0.35rem;
+  font-style: italic;
+}
+
+/* Input Card */
+.input-card {
+  background: #fff;
+  border: 1px solid #e0ddd5;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.input-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 0.6rem;
+  font-family: 'Courier New', monospace;
+}
+
+.textarea {
+  width: 100%;
+  resize: vertical;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #222;
+  background: #fdfdfb;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.textarea:focus { border-color: #888; }
+
+.analyze-btn {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 0.8rem;
+  background: #1a1a1a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background 0.15s, opacity 0.15s;
+}
+
+.analyze-btn:hover:not(:disabled) { background: #333; }
+.analyze-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+/* Gmail actions */
+.button-row {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 0.9rem;
+}
+
+.secondary-btn {
+  flex: 1;
+  padding: 0.65rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #e0ddd5;
+  background: #fdfdfb;
+  color: #1a1a1a;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: background 0.15s, opacity 0.15s, border-color 0.15s;
+}
+
+.secondary-btn:hover:not(:disabled) {
+  background: #f7f6f2;
+  border-color: #d6d2c9;
+}
+
+.secondary-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Error */
+.error-box {
+  background: #fff0f0;
+  border: 1px solid #f5c6c6;
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  font-size: 0.9rem;
+  color: #c0392b;
+  margin-bottom: 1.25rem;
+}
+
+/* Result Card */
+.result-card {
+  background: #fff;
+  border: 1px solid #e0ddd5;
+  border-radius: 12px;
+  overflow: hidden;
+  animation: fadeIn 0.25s ease;
+}
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+.risk-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #e8e5de;
+}
+
+.risk-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.risk-label {
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+/* Sections */
+.section {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid #eeebe3;
+}
+
+.section:last-child { border-bottom: none; }
+
+.section-title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #999;
+  font-family: 'Courier New', monospace;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.count {
+  background: #eee;
+  color: #666;
+  font-size: 0.7rem;
+  padding: 1px 7px;
+  border-radius: 20px;
+}
+
+.empty { font-size: 0.9rem; color: #aaa; font-style: italic; }
+
+/* Lists */
+.list { list-style: none; display: flex; flex-direction: column; gap: 0.45rem; }
+
+.list-item { font-size: 0.9rem; line-height: 1.5; }
+
+.reason-item { display: flex; gap: 0.5rem; align-items: flex-start; }
+
+.bullet { flex-shrink: 0; margin-top: 1px; font-size: 0.85rem; }
+
+.url-item {
+  background: #f7f6f2;
+  border-radius: 6px;
+  padding: 0.45rem 0.75rem;
+}
+
+.url-text {
+  font-family: 'Courier New', monospace;
+  font-size: 0.82rem;
+  color: #555;
+  word-break: break-all;
+}
+
+/* Recommendation */
+.recommendation {
+  border-bottom: none !important;
+  border-radius: 0 0 12px 12px;
+}
+
+.rec-text {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: #333;
+}
